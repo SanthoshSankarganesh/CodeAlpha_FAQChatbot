@@ -1,0 +1,10 @@
+[
+  {"question": "What is CodeAlpha?", "answer": "CodeAlpha is a software development company that offers internship opportunities and project-based learning."},
+  {"question": "How many tasks must I complete?", "answer": "According to the internship instructions, interns must complete the required two or three tasks from the four listed tasks. Follow the exact requirement communicated by your coordinator."},
+  {"question": "Where should I upload my source code?", "answer": "Upload your complete source code to GitHub in a repository named CodeAlpha_ProjectName."},
+  {"question": "How do I submit my completed task?", "answer": "Submit your completed task using the submission form shared in your respective WhatsApp group."},
+  {"question": "Do I need to post on LinkedIn?", "answer": "The instructions ask interns to share their internship status on LinkedIn, tagging @CodeAlpha, and post a video explanation with the GitHub repository link."},
+  {"question": "Will I receive a certificate?", "answer": "The internship overview lists a QR-verified completion certificate and a unique ID certificate among its perks, subject to the internship completion criteria."},
+  {"question": "What is the deadline?", "answer": "Please check the deadline shared by your CodeAlpha coordinator or in your internship group. The task instruction PDF does not specify a date."},
+  {"question": "How can I contact CodeAlpha?", "answer": "The PDF lists services@codealpha.tech and services.codealpha@gmail.com as contact email addresses."}
+]
